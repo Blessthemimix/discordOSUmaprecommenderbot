@@ -296,7 +296,7 @@ async def recommend(ctx, keys: int = None):
     async with aiosqlite.connect(DATABASE_PATH) as db:
         sr_min, sr_max = target_sr - 0.3, target_sr + 0.2
         
-        # Добавляем фильтр исключений в основной запрос
+        # Добавляем наш фильтр исключений в основной запрос
         query = f"SELECT * FROM maps WHERE mode = ? AND key_count = ? AND sr BETWEEN ? AND ? {exclude_query} ORDER BY RANDOM() LIMIT 5"
         params = (mode, target_keys, sr_min, sr_max)
             
