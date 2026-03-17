@@ -17,14 +17,14 @@ MY_DISCORD_ID = .
 # === РОЛИ (Mania & Standard) ===
 DIGIT_MODE_ROLES = {
     "mania": {
-        4: 1480623754240331886, 
-        5: 1480619551422025954, 
-        6: 1480622189412745387,
+        4: personalid, 
+        5: personalid, 
+        6: personalid,
     },
     "osu": {
-        4: 1480961858847506485,
-        5: 1480961445142200481,
-        6: 1480962512336846888,
+        4: personalid,
+        5: personalid,
+        6: personalid,
     }
 }
 
